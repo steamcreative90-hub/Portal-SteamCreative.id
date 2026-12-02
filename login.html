@@ -538,36 +538,30 @@
     }
 
     // ==========================================
-    // USERNAME RESOLVER
+    // USERNAME LOGIN VIA SECURE EDGE FUNCTION
     // ==========================================
 
-    async function resolveUsername(username) {
-
-      const { data, error } = await supabaseClient.rpc(
-        'resolve_username_to_email',
-        {
-          p_username: username.toLowerCase()
-        }
+    async function loginWithUsername(login, password) {
+      const { data, error } = await supabaseClient.functions.invoke(
+        'login-with-username',
+        { body: { login, password } }
       );
 
-      if (error) {
-        console.error('Username resolver error:', error);
-        throw new Error(
-          'Login username belum dikonfigurasi. Silakan gunakan email atau hubungi administrator.'
-        );
+      if (error || !data?.access_token || !data?.refresh_token) {
+        throw new Error(data?.error || error?.message || 'Login gagal. Periksa akun dan password.');
       }
 
-      const email = typeof data === 'string'
-        ? data
-        : Array.isArray(data)
-          ? data[0]?.email
-          : data?.email;
+      const { data: sessionData, error: sessionError } =
+        await supabaseClient.auth.setSession({
+          access_token: data.access_token,
+          refresh_token: data.refresh_token
+        });
 
-      if (!email || typeof email !== 'string') {
-        throw new Error('Username tidak ditemukan.');
+      if (sessionError || !sessionData?.session) {
+        throw new Error('Sesi login tidak berhasil dibuat.');
       }
 
-      return email;
+      return sessionData;
     }
 
     // ==========================================
@@ -601,32 +595,8 @@
           throw new Error('Library Supabase gagal dimuat. Muat ulang halaman dan periksa koneksi/CDN.');
         }
 
-        let email;
-
-        // Detect email or username
-        if (identity.includes('@')) {
-
-          email = identity.toLowerCase();
-
-        } else {
-
-          email = await resolveUsername(identity);
-
-        }
-
-        // Supabase Authentication
-        const { data, error } = await supabaseClient.auth.signInWithPassword({
-          email: email,
-          password: password
-        });
-
-        if (error) {
-          throw error;
-        }
-
-        if (!data.session) {
-          throw new Error('Sesi login tidak berhasil dibuat.');
-        }
+        // Username/email dan password diverifikasi di Edge Function.
+        await loginWithUsername(identity, password);
 
         // Ganti pesan sukses dengan layar loading transisi sebelum masuk portal.
         const transition = document.getElementById('loginTransition');
