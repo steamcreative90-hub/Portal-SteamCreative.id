@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="#060A17" name="theme-color"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>S-TeamCreative.id — Satu Portal, Banyak Solusi Kreatif</title>
+<meta content="Ekosistem digital S-TeamCreative.id: aplikasi AI, materi pembelajaran, dan bahan siap upload." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --bg:#050814;
+  --line:rgba(255,255,255,.13);
+  --muted:#a6b0c3;
+  --blue:#0295e5;
+  --green:#84d12c;
+  --amber:#fdb813;
+  --white:#f8fbff;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  color:var(--white);
+  font-family:Inter,system-ui,sans-serif;
+  background:
+    radial-gradient(ellipse at 12% 10%,rgba(2,149,229,.18),transparent 35%),
+    radial-gradient(ellipse at 90% 28%,rgba(132,209,44,.12),transparent 32%),
+    radial-gradient(ellipse at 52% 92%,rgba(253,184,19,.09),transparent 38%),
+    var(--bg);
+  overflow-x:hidden;
+}
+
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+
+.wrap{
+  width:min(1160px,calc(100% - 40px));
+  margin:auto;
+}
+
+.glass{
+  background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+  border:1px solid var(--line);
+  box-shadow:0 18px 55px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.13);
+  backdrop-filter:blur(22px);
+  -webkit-backdrop-filter:blur(22px);
+}
+
+/* NAVBAR */
+.nav{
+  position:sticky;
+  top:0;
+  z-index:20;
+  border-bottom:1px solid rgba(255,255,255,.1);
+  background:rgba(5,8,20,.76);
+  backdrop-filter:blur(20px);
+}
+
+.navin{
+  height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.mark{
+  width:39px;
+  height:45px;
+  filter:drop-shadow(0 0 12px rgba(2,149,229,.35));
+}
+
+.brandname{
+  font:16px "Archivo Black";
+  letter-spacing:-.04em;
+}
+
+.brandname span{color:var(--blue)}
+
+.brandtag{
+  font:9px "Space Mono";
+  color:#9ba7bb;
+  letter-spacing:.12em;
+  margin-top:5px;
+}
+
+.navlinks{
+  display:flex;
+  gap:27px;
+  color:#c5cede;
+  font-size:12px;
+  font-weight:700;
+}
+
+.navlinks a:hover{color:#fff}
+
+.navcta,.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border-radius:13px;
+  padding:13px 19px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.04em;
+  transition:.2s;
+  border:1px solid transparent;
+}
+
+.navcta,.btn.primary{
+  background:linear-gradient(110deg,#078bd0,#16a8dc);
+  color:white;
+  box-shadow:0 9px 28px rgba(2,149,229,.24);
+}
+
+.navcta:hover,.btn.primary:hover{
+  transform:translateY(-2px);
+  filter:brightness(1.1);
+}
+
+.btn.secondary{
+  border-color:rgba(255,255,255,.2);
+  background:rgba(255,255,255,.055);
+  color:#e9f0fb;
+}
+
+.btn.secondary:hover{
+  background:rgba(255,255,255,.11);
+}
+
+/* EARLY ACCESS */
+.early-access-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border:1px solid rgba(253,184,19,.32);
+  background:rgba(253,184,19,.09);
+  color:#ffd66e;
+  border-radius:999px;
+  padding:7px 11px;
+  margin:0 0 14px;
+  font:10px "Space Mono";
+  letter-spacing:.1em;
+}
+
+.early-access-tag:before{
+  content:"✦";
+  color:#ffd15d;
+}
+
+/* HERO */
+.hero{
+  padding:88px 0 78px;
+  position:relative;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  align-items:center;
+  gap:55px;
+}
+
+.hero-copy{text-align:center}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;
+  padding:9px 14px;
+  color:#dce6f5;
+  font:10px "Space Mono";
+  letter-spacing:.09em;
+  background:rgba(255,255,255,.045);
+}
+
+.dot{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--green);
+  box-shadow:0 0 12px var(--green);
+}
+
+h1{
+  font:clamp(38px,5.3vw,68px)/1.06 "Archivo Black";
+  letter-spacing:-.055em;
+  margin:24px 0 20px;
+  text-transform:uppercase;
+}
+
+.gradient{
+  background:linear-gradient(100deg,#20a9ef,#69d4a0 55%,#a8df46);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.lead{
+  font-size:16px;
+  line-height:1.8;
+  color:#b9c4d5;
+  max-width:700px;
+  margin:auto;
+}
+
+.hero-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin:29px 0 25px;
+}
+
+.microproof{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+  color:#8f9bb0;
+  font:10px "Space Mono";
+}
+
+.microproof span:before{
+  content:"✓";
+  color:var(--green);
+  margin-right:7px;
+}
+
+/* SECTION */
+section{scroll-margin-top:90px}
+
+.section{padding:78px 0}
+
+.section-head{
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 38px;
+}
+
+.kicker{
+  font:10px "Space Mono";
+  letter-spacing:.18em;
+  color:#69bff0;
+  text-transform:uppercase;
+}
+
+.section-head h2{
+  font:clamp(27px,3.7vw,43px)/1.15 "Archivo Black";
+  margin:13px 0;
+}
+
+.section-head p{
+  color:var(--muted);
+  line-height:1.75;
+  font-size:14px;
+  margin:0;
+}
+
+/* FEATURE */
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.feature{
+  padding:25px;
+  border-radius:19px;
+  min-height:210px;
+}
+
+.feature-icon{
+  width:43px;
+  height:43px;
+  border-radius:13px;
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  margin-bottom:20px;
+}
+
+.feature h3{
+  font:17px "Archivo Black";
+  margin:0 0 10px;
+}
+
+.feature p{
+  font-size:12px;
+  color:#aab5c8;
+  line-height:1.7;
+  margin:0;
+}
+
+.blue{
+  background:rgba(2,149,229,.13);
+  color:#4cbaff;
+}
+
+.green{
+  background:rgba(132,209,44,.13);
+  color:#a7e45f;
+}
+
+.amber{
+  background:rgba(253,184,19,.13);
+  color:#ffd15d;
+}
+
+/* APPLICATION */
+.apps-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:13px;
+}
+
+.app-card{
+  padding:19px;
+  border-radius:17px;
+  min-height:165px;
+}
+
+.app-icon{
+  width:35px;
+  height:35px;
+  display:grid;
+  place-items:center;
+  border-radius:8px;
+  margin-bottom:10px;
+  font-size:16px;
+}
+
+.app-card h3{
+  font-size:13px;
+  margin:0 0 7px;
+}
+
+.app-card p{
+  font-size:10px;
+  color:#99a6ba;
+  line-height:1.6;
+  margin:0;
+}
+
+.label{
+  font:9px "Space Mono";
+  color:#6fc7f4;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+/* PRICING */
+.pricing{
+  display:grid;
+  grid-template-columns:1fr .9fr;
+  gap:30px;
+  align-items:center;
+  padding:35px;
+  border-radius:25px;
+}
+
+.price-copy h2{
+  font:clamp(27px,3.6vw,42px)/1.15 "Archivo Black";
+  margin:12px 0;
+}
+
+.price-copy p{
+  font-size:13px;
+  color:#aeb9ca;
+  line-height:1.8;
+  max-width:550px;
+}
+
+.checklist{
+  display:grid;
+  gap:11px;
+  margin-top:23px;
+  color:#d5deeb;
+  font-size:12px;
+}
+
+.checklist span:before{
+  content:"✓";
+  color:var(--green);
+  font-weight:900;
+  margin-right:9px;
+}
+
+.price-box{
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:20px;
+  padding:25px;
+  background:rgba(3,8,22,.5);
+  text-align:center;
+}
+
+.old-price{
+  font:12px "Space Mono";
+  color:#8591a5;
+  text-decoration:line-through;
+}
+
+.price{
+  font:clamp(38px,5vw,55px) "Archivo Black";
+  letter-spacing:-.06em;
+  margin:5px 0;
+}
+
+.price small{
+  font:12px Inter;
+  color:#b5c0d1;
+  letter-spacing:0;
+}
+
+.save{
+  display:inline-block;
+  border-radius:99px;
+  padding:6px 10px;
+  background:rgba(132,209,44,.13);
+  border:1px solid rgba(132,209,44,.25);
+  color:#b7ed7e;
+  font:9px "Space Mono";
+  margin:4px 0 17px;
+}
+
+.timer-label{
+  font:9px "Space Mono";
+  color:#9ca9bc;
+  margin:8px 0;
+}
+
+.timer{
+  font:24px "Space Mono";
+  letter-spacing:.12em;
+  color:#fff;
+  margin:0 0 18px;
+}
+
+.price-box .btn{width:100%}
+
+.fineprint{
+  font-size:9px;
+  color:#78869b;
+  line-height:1.6;
+  margin:12px 0 0;
+}
+
+/* STEPS */
+.steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.step{
+  padding:23px;
+  border-radius:17px;
+}
+
+.step-no{
+  font:11px "Space Mono";
+  color:#68c4f2;
+}
+
+.step h3{
+  font:15px "Archivo Black";
+  margin:12px 0 8px;
+}
+
+.step p{
+  font-size:11px;
+  line-height:1.7;
+  color:#a6b2c5;
+  margin:0;
+}
+
+/* FAQ */
+.faq{
+  max-width:800px;
+  margin:auto;
+  display:grid;
+  gap:10px;
+}
+
+.faq details{
+  border-radius:14px;
+  padding:17px 19px;
+}
+
+.faq summary{
+  cursor:pointer;
+  font-size:13px;
+  font-weight:700;
+  list-style:none;
+}
+
+.faq summary::-webkit-details-marker{display:none}
+
+.faq summary:after{
+  content:"＋";
+  float:right;
+  color:#6cc6f2;
+}
+
+.faq details[open] summary:after{content:"−"}
+
+.faq p{
+  font-size:12px;
+  color:#aab6c8;
+  line-height:1.7;
+  margin:12px 0 0;
+}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--line);
+  padding:27px 0;
+  color:#8290a5;
+  font-size:10px;
+}
+
+.foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.foot strong{
+  font:12px "Archivo Black";
+  color:#e8eef8;
+}
+
+/* LIGHT SWEEP */
+.light-sweep{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+
+.light-sweep:after{
+  content:"";
+  position:absolute;
+  inset:-45% auto -45% -70%;
+  width:42%;
+  pointer-events:none;
+  z-index:2;
+  background:linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255,255,255,0) 25%,
+    rgba(255,255,255,.2) 48%,
+    rgba(125,220,255,.13) 55%,
+    transparent 78%
+  );
+  transform:skewX(-18deg);
+  animation:lightSweep 6.5s ease-in-out infinite;
+}
+
+@keyframes lightSweep{
+  0%,58%{left:-75%;opacity:0}
+  64%{opacity:1}
+  82%{left:145%;opacity:.7}
+  83%,100%{left:145%;opacity:0}
+}
+
+.hero:before{
+  content:"";
+  position:absolute;
+  top:12%;
+  left:-10%;
+  width:360px;
+  height:2px;
+  transform:rotate(-24deg);
+  background:linear-gradient(90deg,transparent,rgba(100,205,255,.7),transparent);
+  filter:blur(2px);
+  opacity:.65;
+  animation:beamDrift 9s ease-in-out infinite;
+  pointer-events:none;
+}
+
+@keyframes beamDrift{
+  0%,100%{translate:-15px 25px;opacity:.15}
+  50%{translate:260px 115px;opacity:.7}
+}
+
+/* SCROLL REVEAL DUA ARAH */
+.reveal{
+  opacity:0;
+  transform:translateY(28px) scale(.975);
+  filter:blur(5px);
+  transition:
+    opacity .75s ease,
+    transform .75s cubic-bezier(.2,.8,.2,1),
+    filter .75s ease;
+}
+
+.reveal.is-visible{
+  opacity:1;
+  transform:translateY(0) scale(1);
+  filter:blur(0);
+}
+
+.reveal.pop{transform:translateY(34px) scale(.94)}
+.reveal.pop.is-visible{transform:translateY(0) scale(1)}
+
+
+/* AI CREATION SHOWCASE */
+.showcase-intro{max-width:760px;margin:0 auto 38px;text-align:center}
+.showcase-app{padding:25px;border-radius:22px;margin:0 0 24px}
+.showcase-app-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.showcase-app-head h3{font:clamp(19px,2.5vw,26px) "Archivo Black";margin:7px 0}
+.showcase-app-head p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.showcase-count{font:10px "Space Mono";color:#9bdcff;white-space:nowrap}
+.showcase-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(220px,.8fr);gap:18px;align-items:start}
+.showcase-player{overflow:hidden;border:1px solid rgba(255,255,255,.14);border-radius:17px;background:#02040a}
+.showcase-frame{position:relative;display:block;width:100%;height:auto;min-height:0;aspect-ratio:16/9;overflow:hidden;background:#02040a}
+.showcase-frame.is-portrait{display:block;width:100%;height:auto;min-height:0;aspect-ratio:16/9;margin:0 auto;overflow:hidden}
+.showcase-frame iframe{position:absolute;top:0;left:0;right:0;bottom:0;width:100%;height:100%;max-width:100%;max-height:100%;border:0}
+.showcase-now{padding:14px 16px}
+.showcase-now strong{display:block;font-size:13px;margin-bottom:5px}
+.showcase-now span{font-size:10px;color:#9daabe}
+.showcase-gallery{min-width:0}
+.showcase-filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 11px}
+.showcase-filter{border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 11px;background:rgba(255,255,255,.04);color:#aebbd0;font:9px "Space Mono";cursor:pointer;transition:.2s}
+.showcase-filter:hover,.showcase-filter.active{border-color:rgba(70,183,240,.7);background:rgba(2,149,229,.14);color:#d9f2ff}
+.showcase-list{display:grid;gap:10px}
+.showcase-item{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;padding:9px;border:1px solid rgba(255,255,255,.12);border-radius:13px;background:rgba(255,255,255,.035);color:inherit;text-align:left;cursor:pointer;transition:.2s}
+.showcase-item:hover,.showcase-item[aria-current="true"]{border-color:rgba(70,183,240,.65);background:rgba(2,149,229,.10)}
+.showcase-thumb{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:linear-gradient(135deg,#12243b,#25334a);display:grid;place-items:center}
+.showcase-thumb.is-portrait{aspect-ratio:9/16;width:64px;justify-self:center}
+.showcase-thumb img{width:100%;height:100%;object-fit:cover}
+.showcase-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:24px;text-shadow:0 2px 12px #000}
+.showcase-item-copy{min-width:0}
+.showcase-item-copy strong{display:block;font-size:11px;line-height:1.45}
+.showcase-item-copy span{display:block;color:#9daabe;font:9px "Space Mono";margin-top:6px}
+.showcase-empty{border:1px dashed rgba(255,255,255,.18);border-radius:14px;padding:22px;color:#9daabe;font-size:11px;line-height:1.7;text-align:center}
+.showcase-note{font-size:10px;color:#7f8da3;margin-top:13px;line-height:1.6}
+@media(max-width:760px){
+ .showcase-app{padding:17px}
+ .showcase-layout{grid-template-columns:1fr}
+ .showcase-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .showcase-item{grid-template-columns:1fr;align-items:start}
+ .showcase-thumb.is-portrait{width:100%;aspect-ratio:9/16;max-height:180px}
+ .showcase-app-head{align-items:flex-start}
+}
+@media(max-width:430px){
+ .showcase-list{grid-template-columns:1fr}
+ .showcase-item{grid-template-columns:112px minmax(0,1fr);align-items:center}
+ .showcase-thumb.is-portrait{width:64px;aspect-ratio:9/16;max-height:none}
+ .showcase-count{font-size:8px}
+}
+
+
+/* SHOWCASE GALLERY: HORIZONTAL STRIP BELOW PLAYER */
+.showcase-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.showcase-gallery{grid-column:1;min-width:0;width:100%}
+.showcase-list{display:flex;flex-flow:row nowrap;gap:12px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:rgba(110,190,235,.45) rgba(255,255,255,.06);-webkit-overflow-scrolling:touch}
+.showcase-item{flex:0 0 250px;min-width:0;grid-template-columns:88px minmax(0,1fr);align-items:center;scroll-snap-align:start}
+.showcase-thumb.is-portrait{width:54px;aspect-ratio:9/16;justify-self:center}
+@media(max-width:760px){
+ .showcase-layout{grid-template-columns:minmax(0,1fr)}
+ .showcase-list{display:flex;flex-flow:row nowrap}
+ .showcase-item{flex:0 0 230px;grid-template-columns:78px minmax(0,1fr);align-items:center}
+ .showcase-thumb.is-portrait{width:48px;aspect-ratio:9/16;max-height:none}
+}
+@media(max-width:430px){
+ .showcase-list{display:flex;flex-flow:row nowrap}
+ .showcase-item{flex:0 0 225px;grid-template-columns:72px minmax(0,1fr);align-items:center}
+ .showcase-thumb.is-portrait{width:44px;aspect-ratio:9/16;max-height:none}
+}
+
+
+
+/* COMPACT HORIZONTAL VIDEO CARDS */
+.showcase-list{gap:9px}
+.showcase-item{flex:0 0 190px;grid-template-columns:62px minmax(0,1fr);gap:9px;padding:7px;border-radius:11px}
+.showcase-thumb{border-radius:7px}
+.showcase-thumb.is-portrait{width:40px}
+.showcase-item-copy strong{font-size:10px;line-height:1.35}
+.showcase-item-copy span{font-size:8px;margin-top:4px}
+@media(max-width:760px){
+ .showcase-item{flex:0 0 185px;grid-template-columns:58px minmax(0,1fr);gap:8px;padding:7px}
+ .showcase-thumb.is-portrait{width:36px;max-height:none}
+}
+@media(max-width:430px){
+ .showcase-item{flex:0 0 175px;grid-template-columns:54px minmax(0,1fr);gap:7px;padding:6px}
+ .showcase-thumb.is-portrait{width:34px}
+}
+
+
+
+/* COMPACT MAIN YOUTUBE PLAYER CARD */
+#visual-player-card,
+#clipper-player-card{
+  width:100%;
+  max-width:620px;
+  margin-left:auto;
+  margin-right:auto;
+}
+#visual-player-card .showcase-frame,
+#clipper-player-card .showcase-frame{
+  width:100%;
+  aspect-ratio:16/9;
+}
+@media(max-width:760px){
+  #visual-player-card,
+  #clipper-player-card{
+    max-width:100%;
+  }
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:38px}
+  .apps-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing{grid-template-columns:1fr}
+  .price-box{max-width:460px;width:100%;margin:auto}
+}
+
+@media(max-width:620px){
+  .wrap{width:min(100% - 28px,1160px)}
+  .navin{height:68px}
+  .brandname{font-size:13px}
+  .brandtag{display:none}
+  .navlinks{display:none}
+  .navcta{padding:11px 13px;font-size:10px}
+  .hero{padding:60px 0 50px}
+  h1{font-size:39px}
+  .lead{font-size:13px}
+  .hero-actions .btn{width:100%}
+  .microproof{font-size:9px;gap:9px}
+  .section{padding:58px 0}
+  .feature-grid{grid-template-columns:1fr}
+  .feature{min-height:0}
+  .apps-grid{grid-template-columns:1fr 1fr}
+  .app-card{padding:14px;min-height:150px}
+  .pricing{padding:22px 16px}
+  .steps{grid-template-columns:1fr}
+  .price{font-size:43px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .light-sweep:after,.hero:before{animation:none!important}
+  .reveal,.reveal.pop{
+    opacity:1;
+    transform:none;
+    filter:none;
+    transition:none;
+  }
+}
+</style>
+</head>
+<body>
+<header class="nav" data-section-id="sec_0_cdec657c">
+<div class="wrap navin">
+<a aria-label="S-TeamCreative beranda" class="brand" href="#beranda">
+<svg class="mark" fill="none" viewbox="0 0 100 115" xmlns="http://www.w3.org/2000/svg">
+<circle cx="23" cy="23" fill="#0295E5" r="9.5"></circle>
+<circle cx="50" cy="14" fill="#8CD82B" r="9.5"></circle>
+<circle cx="77" cy="23" fill="#FDB813" r="9.5"></circle>
+<path d="M73 46C63 34 34 33 25 46C17 58 30 67 50 72" stroke="#0295E5" stroke-linecap="round" stroke-width="13.5"></path>
+<path d="M52 57C72 62 83 72 74 86C64 100 34 100 23 86" stroke="#84D12C" stroke-linecap="round" stroke-width="13.5"></path>
+</svg>
+<div>
+<div class="brandname">S-TEAMCREATIVE<span>.ID</span></div>
+<div class="brandtag">DIGITAL ECOSYSTEM HUB</div>
+</div>
+</a>
+<nav class="navlinks">
+<a href="#ekosistem">Ekosistem</a>
+<a href="#aplikasi">Aplikasi</a>
+  <a href="#showcase">Showcase</a>
+<a href="#bonus">Bonus</a>
+<a href="#akses">Harga</a>
+<a href="#faq">FAQ</a>
+</nav>
+<a class="navcta" data-editable="cta_text" data-editable-type="text" href="http://lynk.id/s-teamcreativeid/914gdn4xo6ve/checkout" rel="noopener" target="_blank">
+AMBIL EARLY ACCESS ↗
+</a>
+</div>
+</header>
+<main data-section-id="sec_1_971968dd">
+<!-- HERO -->
+<section class="hero" id="beranda">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<div class="eyebrow" data-editable="satu_portal_semua_solusi_kreat" data-editable-type="text">
+<span class="dot"></span>
+SATU PORTAL • SEMUA SOLUSI KREATIF
+</div>
+<div class="early-access-tag" data-editable="early_access_member_perintis" data-editable-type="text">EARLY ACCESS • MEMBER PERINTIS</div>
+<h1 data-editable="tingkatkan_produktivitas_kreat" data-editable-type="text">
+TINGKATKAN<br/>
+PRODUKTIVITAS<br/>
+<span class="gradient" data-editable="kreatifmu" data-editable-type="text">KREATIFMU.</span>
+</h1>
+<p class="lead" data-editable="satu_ekosistem_digital_untuk_k" data-editable-type="text">
+Satu ekosistem digital untuk kreator dan pelaku bisnis.
+Temukan aplikasi berbasis AI, materi pembelajaran, serta
+koleksi bahan siap upload dalam satu portal yang praktis.
+</p>
+<div class="hero-actions">
+<a class="btn primary light-sweep" data-editable="cta_text" data-editable-type="text" href="#akses" onclick="document.getElementById('akses').scrollIntoView({behavior:'smooth', block:'start'}); return false;">
+DAPATKAN EARLY ACCESS →
+</a>
+<a class="btn secondary" data-editable="btn_1_text" data-editable-type="text" href="#ekosistem">
+JELAJAHI PORTAL
+</a>
+</div>
+<div class="microproof">
+<span data-editable="aplikasi_ai" data-editable-type="text">Aplikasi AI</span>
+<span data-editable="materi_digital" data-editable-type="text">Materi digital</span>
+<span data-editable="aset_kreatif" data-editable-type="text">Aset kreatif</span>
+</div>
+</div>
+</div>
+</section>
+<!-- EKOSISTEM -->
+<section class="section" id="ekosistem">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker" data-editable="satu_ekosistem_digital" data-editable-type="text">SATU EKOSISTEM DIGITAL</div>
+<h2 data-editable="heading_1" data-editable-type="text">SEMUA YANG KREATOR BUTUHKAN</h2>
+<p data-editable="dirancang_untuk_membantu_peker" data-editable-type="text">
+Dirancang untuk membantu pekerjaan kreatif menjadi lebih praktis,
+mulai dari produksi konten hingga menemukan referensi dan aset digital.
+</p>
+</div>
+<div class="feature-grid">
+<article class="feature glass">
+<div class="feature-icon blue">✧</div>
+<h3 data-editable="heading_2" data-editable-type="text">Application</h3>
+<p data-editable="gunakan_aplikasi_berbasis_ai_u" data-editable-type="text">
+Gunakan aplikasi berbasis AI untuk membantu pembuatan suara,
+konten affiliate, riset YouTube, dan penyusunan prompt kreatif.
+</p>
+</article>
+<article class="feature glass">
+<div class="feature-icon green">▤</div>
+<h3 data-editable="heading_3" data-editable-type="text">Materi</h3>
+<p data-editable="temukan_materi_digital_dan_pan" data-editable-type="text">
+Temukan materi digital dan panduan pembelajaran untuk
+menambah wawasan serta mendukung proses berkarya.
+</p>
+</article>
+<article class="feature glass">
+<div class="feature-icon amber">▧</div>
+<h3 data-editable="heading_4" data-editable-type="text">Bahan Siap Upload</h3>
+<p data-editable="akses_koleksi_aset_digital_yan" data-editable-type="text">
+Akses koleksi aset digital yang dapat membantu kebutuhan
+konten, desain, dan publikasi.
+</p>
+</article>
+</div>
+</div>
+</section>
+<!-- APLIKASI -->
+<section class="section" id="aplikasi">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker" data-editable="kenali_aplikasinya" data-editable-type="text">KENALI APLIKASINYA</div>
+<h2 data-editable="heading_5" data-editable-type="text">TOOLS UNGGULAN S-TEAMCREATIVE</h2>
+<p>Berikut beberapa aplikasi yang tercantum di dalam portal.</p>
+</div>
+<div class="apps-grid">
+<article class="app-card glass">
+<div class="app-icon blue">♫</div>
+<div class="label" data-editable="ai_voice_generator" data-editable-type="text">AI VOICE GENERATOR</div>
+<h3 data-editable="heading_6" data-editable-type="text">S-Teamvoice Pro</h3>
+<p>
+Ubah teks menjadi voice-over berbahasa Indonesia
+dengan pilihan karakter dan ekspresi suara.
+</p>
+</article>
+<article class="app-card glass">
+<div class="app-icon green">✦</div>
+<div class="label" data-editable="ai_content_studio" data-editable-type="text">AI CONTENT STUDIO</div>
+<h3 data-editable="heading_7" data-editable-type="text">S-Team Affiliate Pro Generator</h3>
+<p>
+Bantu produksi konten promosi, visual produk,
+storyboard, dan naskah voice-over.
+</p>
+</article>
+<article class="app-card glass">
+<div class="app-icon" style="background:rgba(255,80,80,.15);color:#ff7777">▶</div>
+<div class="label">YOUTUBE RESEARCH</div>
+<h3 data-editable="heading_8" data-editable-type="text">YouTube Extractor Pro</h3>
+<p>
+Ekstrak metadata video, unduh thumbnail,
+dan buat variasi judul dengan bantuan AI.
+</p>
+</article>
+<article class="app-card glass">
+<div class="app-icon amber">⌘</div>
+<div class="label">AI PROMPT STUDIO</div>
+<h3 data-editable="heading_9" data-editable-type="text">Prompt Generator</h3>
+<p>
+Susun prompt terstruktur untuk kebutuhan visual,
+video, karakter, dan narasi kreatif.
+</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- AI CREATION SHOWCASE -->
+<section class="section" id="showcase">
+  <div class="wrap">
+    <div class="section-head showcase-intro reveal is-visible">
+      <div class="kicker">REAL CREATIONS • YOUTUBE SHOWCASE</div>
+      <h2>SEE WHAT YOU CAN CREATE.</h2>
+      <p>Lihat hasil kreasi menggunakan aplikasi S-TeamCreative. Video diputar langsung di halaman ini.</p>
+    </div>
+
+    <article class="showcase-app glass" id="visual-showcase">
+      <div class="showcase-app-head">
+        <div>
+          <div class="kicker">01 / AI VISUAL GENERATION</div>
+          <h3>S-Team Visual Pro</h3>
+          <p>Eksplorasi hasil animasi dan visual AI dalam format landscape maupun portrait.</p>
+        </div>
+        <div class="showcase-count" id="visual-count">02 VIDEOS</div>
+      </div>
+      <div class="showcase-layout">
+        <div class="showcase-player" id="visual-player-card">
+          <div class="showcase-frame" id="visual-frame">
+            <iframe id="visual-player"
+              src="https://www.youtube.com/embed/34AwPwzofsA?rel=0&modestbranding=1"
+              title="S-Team Visual Pro showcase"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <div class="showcase-now">
+            <strong id="visual-title">S-Team Visual Pro — Showcase 01</strong>
+            <span id="visual-ratio">LANDSCAPE • 16:9</span>
+          </div>
+        </div>
+        <div class="showcase-gallery">
+          <div class="showcase-filters" id="visual-filters" aria-label="Filter rasio video">
+            <button type="button" class="showcase-filter active" data-ratio="all">Semua</button>
+            <button type="button" class="showcase-filter" data-ratio="short">9:16 Portrait</button>
+            <button type="button" class="showcase-filter" data-ratio="video">16:9 Landscape</button>
+          </div>
+          <div class="showcase-list" id="visual-list" aria-label="Daftar video S-Team Visual Pro"></div>
+        </div>
+      </div>
+      <div class="showcase-note">Pilih thumbnail untuk mengganti video utama. Video baru dapat ditambahkan melalui daftar data showcase di bagian script.</div>
+    </article>
+
+    <article class="showcase-app glass" id="clipper-showcase">
+      <div class="showcase-app-head">
+        <div>
+          <div class="kicker">02 / SMART VIDEO CLIPPING</div>
+          <h3>S-Team Auto Clipper</h3>
+          <p>Contoh hasil video pendek dalam format vertikal 9:16.</p>
+        </div>
+        <div class="showcase-count" id="clipper-count">COMING SOON</div>
+      </div>
+      <div class="showcase-empty" id="clipper-empty">Showcase S-Team Auto Clipper akan ditampilkan di sini setelah link YouTube ditambahkan.</div>
+      <div class="showcase-layout" id="clipper-layout" hidden>
+        <div class="showcase-player" id="clipper-player-card">
+          <div class="showcase-frame is-portrait" id="clipper-frame">
+            <iframe id="clipper-player" title="S-Team Auto Clipper showcase" loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <div class="showcase-now">
+            <strong id="clipper-title">S-Team Auto Clipper — Showcase</strong>
+            <span>PORTRAIT • 9:16</span>
+          </div>
+        </div>
+        <div class="showcase-gallery">
+          <div class="showcase-filters" id="clipper-filters" aria-label="Filter rasio video">
+            <button type="button" class="showcase-filter active" data-ratio="all">Semua</button>
+            <button type="button" class="showcase-filter" data-ratio="short">9:16 Portrait</button>
+          </div>
+          <div class="showcase-list" id="clipper-list" aria-label="Daftar video S-Team Auto Clipper"></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- BONUS MEMBER -->
+<section class="section" id="bonus">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">NILAI TAMBAH UNTUK MEMBER</div>
+<h2 data-editable="heading_10" data-editable-type="text">BUKAN CUMA AKSES PORTAL</h2>
+<p>
+Setiap pembelian akses premium juga dilengkapi bonus untuk membantu
+kamu terus belajar, berdiskusi, dan mengikuti perkembangan
+ekosistem S-TeamCreative.
+</p>
+</div>
+<div class="feature-grid">
+<article class="feature glass">
+<div class="feature-icon blue">💬</div>
+<div class="label">BONUS 01</div>
+<h3 data-editable="heading_11" data-editable-type="text">Grup WhatsApp Diskusi</h3>
+<p>
+Bergabung dengan grup diskusi member untuk berbagi pengalaman,
+bertukar ide, dan berdiskusi seputar penggunaan aplikasi
+serta materi di portal.
+</p>
+</article>
+<article class="feature glass">
+<div class="feature-icon green">🤝</div>
+<div class="label">BONUS 02</div>
+<h3 data-editable="heading_12" data-editable-type="text">Support Member</h3>
+<p>
+Dapatkan dukungan dan arahan ketika membutuhkan bantuan
+terkait akses portal maupun penggunaan fitur yang tersedia.
+</p>
+</article>
+<article class="feature glass">
+<div class="feature-icon amber">♻</div>
+<div class="label">BONUS 03</div>
+<h3 data-editable="heading_13" data-editable-type="text">Update Tanpa Biaya Tambahan</h3>
+<p>
+Ikuti update aplikasi, materi, dan bahan siap upload
+yang ditambahkan ke portal tanpa perlu membayar lagi
+untuk setiap pembaruan selama akses/keanggotaan berlaku.
+</p>
+</article>
+</div>
+<p class="fineprint" style="text-align:center;margin-top:18px">
+Ketersediaan grup, dukungan, dan pembaruan mengikuti ketentuan
+keanggotaan S-TeamCreative.id.
+</p>
+</div>
+</section>
+<!-- HARGA -->
+<section class="section" id="akses">
+<div class="wrap">
+<div class="pricing glass">
+<div class="price-copy">
+<div class="kicker">HARGA REGULER &amp; PENAWARAN EARLY ACCESS</div>
+<h2 data-editable="heading_14" data-editable-type="text">
+MAKSIMALKAN IDE.<br/>
+PERCEPAT KARYA.
+</h2>
+<p>
+Lihat harga promo reguler atau manfaatkan penawaran khusus Early Access
+sebagai member perintis S-TeamCreative.id. Nikmati ekosistem digital,
+aplikasi kreatif, materi pembelajaran, dan koleksi aset yang tersedia.
+</p>
+<div class="checklist">
+<span>Akses portal melalui akun pribadi</span>
+<span>Aplikasi kreatif berbasis AI</span>
+<span>Materi dan koleksi digital yang tersedia</span>
+<span>Proses aktivasi akun setelah pembayaran diverifikasi</span>
+</div>
+</div>
+<div class="price-box light-sweep">
+<!-- HARGA PROMO REGULER: DITAMPILKAN TANPA TOMBOL PEMBELIAN -->
+<div class="old-price">Rp999.999</div>
+<div class="price">
+Rp499.999 <small>/ akses</small>
+</div>
+<div class="save">HARGA PROMO REGULER</div>
+<div style="height:1px;background:rgba(255,255,255,.14);margin:22px 0"></div>
+<!-- HARGA EARLY ACCESS -->
+<div class="old-price">Rp999.999</div>
+<div class="save">EARLY ACCESS • HARGA KHUSUS MEMBER AWAL</div>
+<div class="price">
+Rp199.999 <small>/ akses</small>
+</div>
+<div class="timer-label">HARGA PERINTIS S-TEAMCREATIVE</div>
+<a class="btn primary light-sweep" data-editable="btn_2_text" data-editable-type="text" href="http://lynk.id/s-teamcreativeid/914gdn4xo6ve/checkout" rel="noopener" target="_blank">
+KLAIM EARLY ACCESS ↗
+</a>
+<p class="fineprint">
+Early Access merupakan penawaran khusus untuk member awal.
+Pastikan nominal Rp199.999 sudah diterapkan pada halaman checkout
+sebelum melakukan pembayaran.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- PROSES AKTIVASI -->
+<section class="section">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">PROSES AKTIVASI</div>
+<h2 data-editable="heading_15" data-editable-type="text">MUDAH UNTUK MEMULAI</h2>
+<p>
+Setelah transaksi, akses portal disiapkan melalui
+akun pengguna masing-masing.
+</p>
+</div>
+<div class="steps">
+<article class="step glass">
+<div class="step-no">STEP / 01</div>
+<h3 data-editable="heading_16" data-editable-type="text">Lakukan Pembelian</h3>
+<p>
+Kunjungi halaman Lynk.id S-TeamCreative
+dan ikuti proses checkout yang tersedia.
+</p>
+</article>
+<article class="step glass">
+<div class="step-no">STEP / 02</div>
+<h3 data-editable="heading_17" data-editable-type="text">Verifikasi Pembayaran</h3>
+<p>
+Admin memeriksa transaksi dan data pembeli
+untuk proses aktivasi.
+</p>
+</article>
+<article class="step glass">
+<div class="step-no">STEP / 03</div>
+<h3 data-editable="heading_18" data-editable-type="text">Terima Akun Pribadi</h3>
+<p>
+Setelah verifikasi, akun akses individual akan disiapkan
+dan informasinya dikirimkan secara pribadi.
+</p>
+</article>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="section" id="faq">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">PUSAT INFORMASI</div>
+<h2 data-editable="heading_19" data-editable-type="text">PERTANYAAN UMUM</h2>
+</div>
+<div class="faq">
+<details class="glass">
+<summary>Apa itu S-TeamCreative.id?</summary>
+<p>
+S-TeamCreative.id adalah portal ekosistem digital yang memuat
+aplikasi, materi pembelajaran, dan bahan siap upload
+untuk mendukung kebutuhan kreatif.
+</p>
+</details>
+<details class="glass">
+<summary>Bagaimana cara mendapatkan akses Early Access?</summary>
+<p>
+Pilih penawaran Early Access seharga Rp199.999 melalui tombol Klaim
+Early Access. Setelah pembayaran diverifikasi, admin akan menyiapkan
+akun individual dan mengirimkan informasi akses secara pribadi.
+</p>
+</details>
+<details class="glass">
+<summary>Apakah saya mendapatkan akun sendiri?</summary>
+<p>
+Ya. Proses aktivasi menggunakan akun individual untuk setiap
+pembeli. Jangan membagikan informasi login atau tautan akses
+kepada pihak lain.
+</p>
+</details>
+<details class="glass">
+<summary>Apakah semua materi langsung tersedia?</summary>
+<p>
+Isi portal mengikuti katalog dan ketersediaan yang ditampilkan
+di dalam akun. Beberapa materi dapat diberi keterangan segera hadir.
+</p>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer data-section-id="sec_2_3547de8f">
+<div class="wrap foot">
+<strong>S-TEAMCREATIVE<span data-editable="id" data-editable-type="text" style="color:var(--blue)">.ID</span></strong>
+<span data-editable="_steamcreativeid_seluruh_hak_c" data-editable-type="text">
+© <span id="year"></span>
+S-TeamCreative.id. Seluruh hak cipta dilindungi.
+</span>
+<a href="#beranda">Kembali ke atas ↑</a>
+</div>
+</footer>
+<script>
+
+(function(){
+
+  document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+
+  
+/* DYNAMIC YOUTUBE SHOWCASE
+   Tambahkan item baru ke array di bawah ini.
+   type: "short" untuk Shorts (9:16), "video" untuk video biasa (16:9).
+*/
+(function(){
+  const showcaseData = {
+    visual: [
+      { id: "34AwPwzofsA", title: "S-Team Visual Pro — Showcase 01", type: "video" },
+      { id: "Bh40_aZ9X3w", title: "S-Team Visual Pro — Showcase 02", type: "short" },
+      { id: "WOROTejlWLg", title: "S-Team Visual Pro — Showcase 03", type: "short" }
+    ],
+    clipper: []
+  };
+
+  function youtubeId(value){
+    const raw = String(value || "").trim();
+    if (/^[\w-]{11}$/.test(raw)) return raw;
+    try {
+      const url = new URL(raw);
+      if (url.hostname.includes("youtu.be")) return url.pathname.split("/").filter(Boolean)[0] || "";
+      const parts = url.pathname.split("/").filter(Boolean);
+      if (parts[0] === "shorts" || parts[0] === "embed") return parts[1] || "";
+      return url.searchParams.get("v") || "";
+    } catch(e) { return ""; }
+  }
+
+  function renderGroup(key){
+    const items = showcaseData[key].map(item => ({
+      ...item,
+      id: youtubeId(item.id),
+      type: item.type === "short" ? "short" : "video"
+    })).filter(item => item.id);
+
+    const prefix = key === "visual" ? "visual" : "clipper";
+    const list = document.getElementById(prefix + "-list");
+    const count = document.getElementById(prefix + "-count");
+    const empty = key === "clipper" ? document.getElementById("clipper-empty") : null;
+    const layout = key === "clipper" ? document.getElementById("clipper-layout") : null;
+    if (!list || !count) return;
+
+    count.textContent = items.length ? String(items.length).padStart(2,"0") + " VIDEOS" : "COMING SOON";
+    if (!items.length) {
+      if (empty) empty.hidden = false;
+      if (layout) layout.hidden = true;
+      return;
+    }
+    if (empty) empty.hidden = true;
+    if (layout) layout.hidden = false;
+
+    const player = document.getElementById(prefix + "-player");
+    const frame = document.getElementById(prefix + "-frame");
+    const title = document.getElementById(prefix + "-title");
+    const ratio = key === "visual" ? document.getElementById("visual-ratio") : null;
+    const filters = document.getElementById(prefix + "-filters");
+    let activeRatio = "all";
+    let activeItem = items[0];
+
+    function select(item, autoplay){
+      player.src = "https://www.youtube.com/embed/" + item.id + "?rel=0&modestbranding=1" + (autoplay ? "&autoplay=1" : "");
+      frame.classList.toggle("is-portrait", item.type === "short");
+      title.textContent = item.title;
+      if (ratio) ratio.textContent = item.type === "short" ? "PORTRAIT • 9:16" : "LANDSCAPE • 16:9";
+      activeItem = item;
+      list.querySelectorAll(".showcase-item").forEach(button => {
+        button.setAttribute("aria-current", button.dataset.videoId === item.id ? "true" : "false");
+      });
+    }
+
+    function renderItems(){
+      const visibleItems = activeRatio === "all" ? items : items.filter(item => item.type === activeRatio);
+      list.innerHTML = "";
+      visibleItems.forEach((item) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "showcase-item";
+      button.dataset.videoId = item.id;
+      button.setAttribute("aria-current", item.id === activeItem.id ? "true" : "false");
+
+      const thumb = document.createElement("span");
+      thumb.className = "showcase-thumb" + (item.type === "short" ? " is-portrait" : "");
+      const image = document.createElement("img");
+      image.src = "https://i.ytimg.com/vi/" + item.id + "/hqdefault.jpg";
+      image.alt = "";
+      image.loading = "lazy";
+      thumb.appendChild(image);
+      const play = document.createElement("span");
+      play.className = "showcase-play";
+      play.textContent = "▶";
+      thumb.appendChild(play);
+
+      const copy = document.createElement("span");
+      copy.className = "showcase-item-copy";
+      const name = document.createElement("strong");
+      name.textContent = item.title;
+      const format = document.createElement("span");
+      format.textContent = item.type === "short" ? "PORTRAIT • 9:16" : "LANDSCAPE • 16:9";
+      copy.append(name, format);
+      button.append(thumb, copy);
+      button.addEventListener("click", () => select(item, true));
+      list.appendChild(button);
+      });
+      if (visibleItems.length) {
+        const stillVisible = visibleItems.some(item => item.id === activeItem.id);
+        if (!stillVisible) select(visibleItems[0], false);
+        else {
+          list.querySelectorAll(".showcase-item").forEach(button => {
+            button.setAttribute("aria-current", button.dataset.videoId === activeItem.id ? "true" : "false");
+          });
+        }
+      }
+    }
+
+    if (filters) {
+      filters.querySelectorAll(".showcase-filter").forEach(button => {
+        button.addEventListener("click", () => {
+          activeRatio = button.dataset.ratio || "all";
+          filters.querySelectorAll(".showcase-filter").forEach(filter => filter.classList.toggle("active", filter === button));
+          renderItems();
+        });
+      });
+    }
+    renderItems();
+    select(items[0], false);
+  }
+
+  renderGroup("visual");
+  renderGroup("clipper");
+})();
+
+/* ANIMASI POP-UP SAAT SCROLL NAIK DAN TURUN */
+
+  const revealTargets = document.querySelectorAll(
+    '.section-head, .feature, .app-card, .pricing, .step, .faq details, .showcase-app'
+  );
+
+  revealTargets.forEach((el,index)=>{
+
+    el.classList.add('reveal');
+
+    if(el.matches('.feature, .app-card, .step, .faq details')){
+      el.classList.add('pop');
+    }
+
+    el.style.transitionDelay =
+      (index % 4) * 75 + 'ms';
+
+  });
+
+
+  if('IntersectionObserver' in window){
+
+    const observer = new IntersectionObserver((entries)=>{
+
+      entries.forEach(entry=>{
+
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+        }else{
+          entry.target.classList.remove('is-visible');
+        }
+
+      });
+
+    },{
+      threshold:0.13,
+      rootMargin:'0px 0px -35px 0px'
+    });
+
+    revealTargets.forEach(el=>{
+      observer.observe(el);
+    });
+
+  }else{
+
+    revealTargets.forEach(el=>{
+      el.classList.add('is-visible');
+    });
+
+  }
+
+})();
+
+</script>
+</body>
+</html>
