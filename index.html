@@ -1347,7 +1347,7 @@
                             Detail
                         </button>
                         <a href="${item.link}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="inline-flex shrink-0 whitespace-nowrap items-center gap-1 px-3 py-2 rounded-xl font-display text-[10px] uppercase tracking-wider text-white bg-brand-blue hover:bg-sky-400 shadow-[0_0_15px_rgba(2,149,229,0.4)] transition-all">
-                            <span>${item.category === 'Materi' ? 'Akses Materi' : item.category === 'Koleksi' ? 'Akses' : 'Buka App'}</span>
+                            <span>${['S Team Visual Pro', 'S Team Auto Clipper'].includes(item.title) ? 'Download' : item.category === 'Materi' ? 'Akses Materi' : item.category === 'Koleksi' ? 'Akses' : 'Buka App'}</span>
                             <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                         </a>
                     </div>
@@ -1517,7 +1517,7 @@
                 actionBtn.target = '_blank';
                 actionBtn.rel = 'noopener noreferrer';
                 actionBtn.onclick = null;
-                actionBtn.innerHTML = `<span>${item.category === 'Materi' ? 'Akses Materi' : item.category === 'Koleksi' ? 'Akses' : 'Buka App'}</span><i data-lucide="external-link" class="w-4 h-4"></i>`;
+                actionBtn.innerHTML = `<span>${['S Team Visual Pro', 'S Team Auto Clipper'].includes(item.title) ? 'Download' : item.category === 'Materi' ? 'Akses Materi' : item.category === 'Koleksi' ? 'Akses' : 'Buka App'}</span><i data-lucide="external-link" class="w-4 h-4"></i>`;
             } else {
                 actionBtn.href = '#';
                 actionBtn.removeAttribute('target');
