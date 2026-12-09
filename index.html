@@ -1366,10 +1366,17 @@
                             <div class="w-12 h-12 rounded-2xl ${iconBoxStyle} flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
                                 ${getProductIconHtml(item, 'w-6 h-6')}
                             </div>
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-pixel text-[10px] uppercase tracking-wider border ${style.badgeBg}">
-                                <span class="w-1.5 h-1.5 rounded-full ${style.dotColor}"></span>
-                                ${item.category}
-                            </span>
+                            <div class="flex flex-col items-end gap-2 shrink-0">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-pixel text-[10px] uppercase tracking-wider border ${style.badgeBg}">
+                                    <span class="w-1.5 h-1.5 rounded-full ${style.dotColor}"></span>
+                                    ${item.category}
+                                </span>
+                                ${item.title === 'S Team Auto Clipper' ? `
+                                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-pixel text-[8px] uppercase tracking-wider text-emerald-200 bg-emerald-400/10 border border-emerald-300/25">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span>
+                                    LAST UPDATE
+                                </span>` : ''}
+                            </div>
                         </div>
 
                         <!-- Sub-tag -->
