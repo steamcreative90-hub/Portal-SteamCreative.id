@@ -1374,7 +1374,7 @@
                                 ${['S Team Auto Clipper', 'S Team Visual Pro'].includes(item.title) ? `
                                 <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-pixel text-[8px] uppercase tracking-wider text-emerald-200 bg-emerald-400/10 border border-emerald-300/25">
                                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span>
-                                    LAST UPDATE • 09 DES 2026
+                                    ${item.title === 'S Team Auto Clipper' ? 'LAST UPDATE • 10 DES 2026' : 'LAST UPDATE • 09 DES 2026'}
                                 </span>` : ''}
                             </div>
                         </div>
