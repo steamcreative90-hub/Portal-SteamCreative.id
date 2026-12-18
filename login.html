@@ -541,10 +541,15 @@
     // USERNAME LOGIN VIA SECURE EDGE FUNCTION
     // ==========================================
 
-    async function loginWithUsername(login, password) {
+    async function loginWithUsername(username, password) {
       const { data, error } = await supabaseClient.functions.invoke(
         'login-with-username',
-        { body: { login, password } }
+        {
+          body: {
+            username: username.trim(),
+            password
+          }
+        }
       );
 
       if (error || !data?.access_token || !data?.refresh_token) {
